@@ -60,7 +60,7 @@ jobs:
           manifest["scope"] = "./"
           manifest["name"] = "CHROSys Deck Preview"
           manifest["short_name"] = "CHROSys Test"
-          manifest_path.write_text(json.dumps(manifest, indent=2) + "\\n", encoding="utf-8")
+          manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
           index_path = preview / "index.html"
           html = index_path.read_text(encoding="utf-8")
