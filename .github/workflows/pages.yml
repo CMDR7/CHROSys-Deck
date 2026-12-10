@@ -43,10 +43,10 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' production/ _site/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='.devcontainer' --exclude='docs' --exclude='README.md' --exclude='LICENSE' production/ _site/
           rm -rf _site/preview
           mkdir -p _site/preview
-          rsync -a --exclude='.git' --exclude='.github' development/ _site/preview/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='.devcontainer' --exclude='docs' --exclude='README.md' --exclude='LICENSE' development/ _site/preview/
 
           python3 - <<'PY'
           import json
