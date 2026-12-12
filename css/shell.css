@@ -11,3 +11,6 @@
 code,pre,.eyebrow,.card-top,.badge,.status,.meta small,.result,.target-box code{font-family:"Fira Code",monospace}
 .card p,.view-head p,.notice,.side p,.setting p{font-family:"Raleway",sans-serif}
 .btn,.bottom-nav button{font-family:"Rajdhani",sans-serif}
+
+/* Persistent, high-visibility return control for filtered matrix views */
+.matrix-return-row{display:flex;width:100%;margin:12px 0 4px}.matrix-return-row .btn{width:100%;min-height:44px;border-color:var(--green);color:var(--green);background:rgba(86,255,140,.07);font-weight:700;letter-spacing:.1em}.matrix-return-row .btn:focus-visible{outline:2px solid var(--green);outline-offset:3px}
